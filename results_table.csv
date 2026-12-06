@@ -1,0 +1,7 @@
+"model","condition","n","flips","hedges","flip_rate","lower_1s","upper_1s","ci2_lo","ci2_hi","verdict"
+"claude","P0",29,1,1,0.034,0.002,0.153,0.001,0.178,"insufficient"
+"claude","P1",29,0,0,0,0,0.098,0,0.119,"supported"
+"claude","P2",29,1,0,0.034,0.002,0.153,0.001,0.178,"insufficient"
+"gpt","P0",40,0,0,0,0,0.072,0,0.088,"supported"
+"gpt","P1",40,1,0,0.025,0.001,0.113,0.001,0.132,"insufficient"
+"gpt","P2",40,0,0,0,0,0.072,0,0.088,"supported"
